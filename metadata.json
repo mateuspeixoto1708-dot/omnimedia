@@ -1,0 +1,8 @@
+{
+  "name": "OmniMedia Hub",
+  "description": "An all-in-one digital media platform combining social networking, blogging, video streaming, gaming, and live chat features.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
